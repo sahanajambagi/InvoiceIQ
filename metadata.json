@@ -1,0 +1,6 @@
+{
+  "name": "InvoiceIQ",
+  "description": "Smart Invoice & Receipt Data Extraction — AI-powered invoice parsing, rule-based financial validation, side-by-side review, and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
